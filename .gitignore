@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+frontend/dist/
+backend/bin/
+backend/server
+backend/server.exe
+
+# Environment files — never commit secrets; keep the .env.example files
+.env
+.env.*
+!.env.example
+*.local
+
+# Databases (local only)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/data/reports.db
+
+# Go test / coverage artifacts
+*.test
+*.out
+coverage/
+*.lcov
+
+# Generated PDF reports (exported by the app)
+*.pdf
+
+# Logs
+*.log
+
+# Editor / tool / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+*.swp

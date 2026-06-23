@@ -1,0 +1,9 @@
+bin/
+server
+server.exe
+*.db
+*.db-shm
+*.db-wal
+.env
+Dockerfile
+.dockerignore

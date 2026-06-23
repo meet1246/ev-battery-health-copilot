@@ -1,0 +1,29 @@
+# Run the whole stack:  docker compose up --build
+# Frontend → http://localhost:5173   Backend → http://localhost:8080
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      FRONTEND_ORIGIN: "http://localhost:5173"
+      DATABASE_PATH: "/data/reports.db"
+      # Optional — set to use the OpenAI agent instead of the deterministic mock:
+      # OPENAI_API_KEY: "${OPENAI_API_KEY}"
+      # OPENAI_MODEL: "gpt-4o-mini"
+    volumes:
+      - backend-data:/data
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend-data:
