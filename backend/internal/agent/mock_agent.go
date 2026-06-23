@@ -3,7 +3,7 @@ package agent
 import (
 	"fmt"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // educationalDisclaimer is the canonical disclaimer applied to every report,

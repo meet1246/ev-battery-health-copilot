@@ -3,7 +3,7 @@ package api
 import (
 	"sync"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // analysisContext holds the most recent successful analysis in memory so the

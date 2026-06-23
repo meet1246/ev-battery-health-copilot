@@ -3,7 +3,7 @@ package analyzer
 import (
 	"math"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // ============================================================================

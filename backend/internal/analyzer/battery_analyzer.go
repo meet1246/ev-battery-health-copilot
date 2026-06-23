@@ -7,7 +7,7 @@ import (
 	"errors"
 	"math"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // ErrNoRecords is returned when analysis is requested with no telemetry.

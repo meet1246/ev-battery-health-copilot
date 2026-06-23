@@ -8,10 +8,10 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/analyzer"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/parser"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/risk"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/analyzer"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/parser"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/risk"
 )
 
 // CompareHandler analyzes two telemetry CSVs and returns both analyses + risk

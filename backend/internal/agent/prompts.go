@@ -3,7 +3,7 @@ package agent
 import (
 	"encoding/json"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // systemPrompt strictly constrains the model: it explains the provided numbers

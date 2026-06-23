@@ -7,8 +7,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/agent"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/agent"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // maxQuestionLength bounds the user's question length.

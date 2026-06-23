@@ -6,7 +6,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/config"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/config"
 )
 
 // HealthResponse is the JSON payload returned by the health endpoint.

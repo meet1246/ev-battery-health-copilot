@@ -11,8 +11,8 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/config"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/config"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // Report sources.

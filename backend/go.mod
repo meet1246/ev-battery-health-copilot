@@ -1,4 +1,4 @@
-module github.com/meetbrahmbhatt/ev-battery-health-copilot/backend
+module github.com/meet1246/ev-battery-health-copilot/backend
 
 go 1.26.4
 

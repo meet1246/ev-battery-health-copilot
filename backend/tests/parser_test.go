@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/parser"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/parser"
 )
 
 const header = "timestamp,soc,battery_temp,voltage,current,charging_power,outside_temp,mileage,charger_type"

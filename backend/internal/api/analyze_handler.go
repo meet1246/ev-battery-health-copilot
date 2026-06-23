@@ -8,11 +8,11 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/agent"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/analyzer"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/parser"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/risk"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/agent"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/analyzer"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/parser"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/risk"
 )
 
 // AnalyzeHandler runs the battery analysis engine over telemetry, then asks the

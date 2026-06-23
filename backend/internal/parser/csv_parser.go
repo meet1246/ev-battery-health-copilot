@@ -7,7 +7,7 @@ import (
 	"encoding/csv"
 	"io"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // ParseError is a structural problem that prevents parsing the file at all

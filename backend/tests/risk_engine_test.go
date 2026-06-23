@@ -3,8 +3,8 @@ package tests
 import (
 	"testing"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/risk"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/risk"
 )
 
 func hasCategory(factors []models.RiskFactor, category string) bool {

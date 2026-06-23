@@ -6,7 +6,7 @@ package risk
 import (
 	"fmt"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // Detection thresholds, kept together for easy auditing/tuning.

@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // OpenAIEndpoint is the chat completions URL. It is a variable (not a const) so

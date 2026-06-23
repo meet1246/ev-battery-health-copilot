@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/analyzer"
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/analyzer"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // makeRecord builds a telemetry record; only the fields relevant to scoring vary.

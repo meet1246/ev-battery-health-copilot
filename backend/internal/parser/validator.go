@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/meetbrahmbhatt/ev-battery-health-copilot/backend/internal/models"
+	"github.com/meet1246/ev-battery-health-copilot/backend/internal/models"
 )
 
 // RequiredHeaders is the exact, ordered set of CSV columns the parser accepts.
